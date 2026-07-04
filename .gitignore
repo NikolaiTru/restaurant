@@ -1,0 +1,20 @@
+# Секреты — никогда не коммитить
+.env
+.env.local
+.env.*.local
+
+# Зависимости и сборка (появятся после Этапа 1)
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Системное
+.DS_Store
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
